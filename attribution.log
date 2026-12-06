@@ -161,3 +161,253 @@ done a1u1000_seed101_r2h0.csv
 done a1u1000zs_seed101_r2h0.csv
 done a1u1000_seed102_r2h0.csv
 done a1u1000zs_seed102_r2h0.csv
+done a1_seed100_r2h1.csv
+done a1zs_seed100_r2h1.csv
+done a1_seed101_r2h1.csv
+done a1zs_seed101_r2h1.csv
+done a1_seed102_r2h1.csv
+done a1zs_seed102_r2h1.csv
+done a2_seed100_r2h1.csv
+done a2zs_seed100_r2h1.csv
+done a2_seed101_r2h1.csv
+done a2zs_seed101_r2h1.csv
+done a2_seed102_r2h1.csv
+done a2zs_seed102_r2h1.csv
+done a1u124_seed100_r2h1.csv
+done a1u124zs_seed100_r2h1.csv
+done a1u124_seed101_r2h1.csv
+done a1u124zs_seed101_r2h1.csv
+done a1u124_seed102_r2h1.csv
+done a1u124zs_seed102_r2h1.csv
+done a1u1000_seed100_r2h1.csv
+done a1u1000zs_seed100_r2h1.csv
+done a1u1000_seed101_r2h1.csv
+done a1u1000zs_seed101_r2h1.csv
+done a1u1000_seed102_r2h1.csv
+done a1u1000zs_seed102_r2h1.csv
+done a1_seed100_r3h0.csv
+done a1zs_seed100_r3h0.csv
+done a1_seed101_r3h0.csv
+done a1zs_seed101_r3h0.csv
+done a1_seed102_r3h0.csv
+done a1zs_seed102_r3h0.csv
+done a2_seed100_r3h0.csv
+done a2zs_seed100_r3h0.csv
+done a2_seed101_r3h0.csv
+done a2zs_seed101_r3h0.csv
+done a2_seed102_r3h0.csv
+done a2zs_seed102_r3h0.csv
+done a1u124_seed100_r3h0.csv
+done a1u124zs_seed100_r3h0.csv
+done a1u124_seed101_r3h0.csv
+done a1u124zs_seed101_r3h0.csv
+done a1u124_seed102_r3h0.csv
+done a1u124zs_seed102_r3h0.csv
+done a1u1000_seed100_r3h0.csv
+done a1u1000zs_seed100_r3h0.csv
+done a1u1000_seed101_r3h0.csv
+done a1u1000zs_seed101_r3h0.csv
+done a1u1000_seed102_r3h0.csv
+done a1u1000zs_seed102_r3h0.csv
+done a1_seed100_r3h1.csv
+done a1zs_seed100_r3h1.csv
+done a1_seed101_r3h1.csv
+done a1zs_seed101_r3h1.csv
+done a1_seed102_r3h1.csv
+done a1zs_seed102_r3h1.csv
+done a2_seed100_r3h1.csv
+done a2zs_seed100_r3h1.csv
+done a2_seed101_r3h1.csv
+done a2zs_seed101_r3h1.csv
+done a2_seed102_r3h1.csv
+done a2zs_seed102_r3h1.csv
+done a1u124_seed100_r3h1.csv
+done a1u124zs_seed100_r3h1.csv
+done a1u124_seed101_r3h1.csv
+done a1u124zs_seed101_r3h1.csv
+done a1u124_seed102_r3h1.csv
+done a1u124zs_seed102_r3h1.csv
+done a1u1000_seed100_r3h1.csv
+done a1u1000zs_seed100_r3h1.csv
+done a1u1000_seed101_r3h1.csv
+done a1u1000zs_seed101_r3h1.csv
+done a1u1000_seed102_r3h1.csv
+done a1u1000zs_seed102_r3h1.csv
+done a1_seed100_r4h0.csv
+done a1zs_seed100_r4h0.csv
+done a1_seed101_r4h0.csv
+done a1zs_seed101_r4h0.csv
+done a1_seed102_r4h0.csv
+done a1zs_seed102_r4h0.csv
+done a2_seed100_r4h0.csv
+done a2zs_seed100_r4h0.csv
+done a2_seed101_r4h0.csv
+done a2zs_seed101_r4h0.csv
+done a2_seed102_r4h0.csv
+done a2zs_seed102_r4h0.csv
+done a1u124_seed100_r4h0.csv
+done a1u124zs_seed100_r4h0.csv
+done a1u124_seed101_r4h0.csv
+done a1u124zs_seed101_r4h0.csv
+done a1u124_seed102_r4h0.csv
+done a1u124zs_seed102_r4h0.csv
+done a1u1000_seed100_r4h0.csv
+done a1u1000zs_seed100_r4h0.csv
+done a1u1000_seed101_r4h0.csv
+done a1u1000zs_seed101_r4h0.csv
+done a1u1000_seed102_r4h0.csv
+done a1u1000zs_seed102_r4h0.csv
+done a1_seed100_r4h1.csv
+done a1zs_seed100_r4h1.csv
+done a1_seed101_r4h1.csv
+done a1zs_seed101_r4h1.csv
+done a1_seed102_r4h1.csv
+done a1zs_seed102_r4h1.csv
+done a2_seed100_r4h1.csv
+done a2zs_seed100_r4h1.csv
+done a2_seed101_r4h1.csv
+done a2zs_seed101_r4h1.csv
+done a2_seed102_r4h1.csv
+done a2zs_seed102_r4h1.csv
+done a1u124_seed100_r4h1.csv
+done a1u124zs_seed100_r4h1.csv
+done a1u124_seed101_r4h1.csv
+done a1u124zs_seed101_r4h1.csv
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+done a1u124_seed102_r4h1.csv
+done a1u124zs_seed102_r4h1.csv
+done a1u1000_seed100_r4h1.csv
+done a1u1000zs_seed100_r4h1.csv
+done a1u1000_seed101_r4h1.csv
+done a1u1000zs_seed101_r4h1.csv
+done a1u1000_seed102_r4h1.csv
+done a1u1000zs_seed102_r4h1.csv
+## d7-attribution — decision 007's A1, A2 and dose-response, as decision 014 fixes them (2026-12-06, commit `557eb36`)
+
+- Command: `uv run python scripts/d7_attribution.py`. Development folds only. Dose users: one draw (seed 7) over the sorted Aalto train users; the 124 are inside the 1,000: True.
+- Pre-training windows: A1 742,776 (15462 users), A2 22,798 (124 users), Aalto-124 6,016 (124 users), Aalto-1000 47,919 (1000 users). 5,000 steps each.
+
+| arm | seed | Aalto gate random → trained | CA-159 gate random → trained | own source | own margin ≥ 0.05 | loss (last 500) | min |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| A1 | 0 | 0.7733 → 0.9431 | 0.7768 → 0.9156 | aalto | yes | 2.019 | 2.2 |
+| A1 | 1 | 0.7727 → 0.9353 | 0.7490 → 0.9056 | aalto | yes | 2.000 | 2.2 |
+| A1 | 2 | 0.7823 → 0.9404 | 0.7747 → 0.9155 | aalto | yes | 2.011 | 2.2 |
+| A1 | 100 | 0.7893 → 0.9405 | 0.7823 → 0.9160 | aalto | yes | 2.034 | 2.3 |
+| A1 | 101 | 0.7661 → 0.9408 | 0.7596 → 0.9126 | aalto | yes | 2.053 | 2.3 |
+| A1 | 102 | 0.7763 → 0.9383 | 0.7840 → 0.9141 | aalto | yes | 2.039 | 2.2 |
+| A2 | 0 | 0.7646 → 0.9097 | 0.7717 → 0.9213 | ca159 | yes | 2.326 | 2.3 |
+| A2 | 1 | 0.7584 → 0.8913 | 0.7409 → 0.9200 | ca159 | yes | 2.299 | 2.3 |
+| A2 | 2 | 0.7747 → 0.9028 | 0.7708 → 0.9193 | ca159 | yes | 2.301 | 2.3 |
+| A2 | 100 | 0.7794 → 0.9102 | 0.7774 → 0.9230 | ca159 | yes | 2.323 | 2.3 |
+| A2 | 101 | 0.7568 → 0.8965 | 0.7485 → 0.9187 | ca159 | yes | 2.312 | 2.3 |
+| A2 | 102 | 0.7676 → 0.9033 | 0.7787 → 0.9249 | ca159 | yes | 2.297 | 2.4 |
+| Aalto-124 | 100 | 0.7893 → 0.9163 | 0.7823 → 0.8865 | aalto | yes | 1.569 | 2.2 |
+| Aalto-124 | 101 | 0.7661 → 0.9101 | 0.7596 → 0.8737 | aalto | yes | 1.568 | 2.0 |
+| Aalto-124 | 102 | 0.7763 → 0.9209 | 0.7840 → 0.8718 | aalto | yes | 1.597 | 2.0 |
+| Aalto-1000 | 100 | 0.7893 → 0.9432 | 0.7823 → 0.8989 | aalto | yes | 2.025 | 2.1 |
+| Aalto-1000 | 101 | 0.7661 → 0.9394 | 0.7596 → 0.8959 | aalto | yes | 2.046 | 2.2 |
+| Aalto-1000 | 102 | 0.7763 → 0.9429 | 0.7840 → 0.9166 | aalto | yes | 1.990 | 2.3 |
+
+Grids on the inner split (pooled AUC mean over k on the 5 inner-validation subjects; not comparable with 10-fold numbers):
+
+| arm | steps | lr | per seed | seed mean | seed sd |
+| --- | --- | --- | --- | --- | --- |
+| A1 | 500 | 0.001 | 0.9326, 0.9271, 0.8567 | 0.9055 | 0.0423 |
+| A1 | 500 | 0.0003 | 0.9008, 0.9253, 0.8942 | 0.9068 | 0.0164 |
+| A1 | 2000 | 0.001 | 0.9192, 0.9112, 0.9081 | 0.9128 | 0.0057 |
+| A1 | 2000 | 0.0003 | 0.8994, 0.9182, 0.9190 | 0.9122 | 0.0111 |
+| A2 | 500 | 0.001 | 0.9396, 0.9281, 0.8487 | 0.9054 | 0.0495 |
+| A2 | 500 | 0.0003 | 0.9124, 0.9243, 0.8837 | 0.9068 | 0.0209 |
+| A2 | 2000 | 0.001 | 0.9054, 0.8972, 0.9176 | 0.9067 | 0.0103 |
+| A2 | 2000 | 0.0003 | 0.9012, 0.9018, 0.9314 | 0.9115 | 0.0173 |
+
+- Chosen (decision 010 rule): A1 2000 steps, lr 0.001; A2 500 steps, lr 0.001; Aalto-124 2000 steps, lr 0.001; Aalto-1000 2000 steps, lr 0.001 (dose points take A1's).
+
+| arm | seeds | AUC k=10 | AUC k=200 | AUC mean over k (seed sd) | EER | FNR@TNR99 | MAP@R |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| A1 | [100, 101, 102] | 0.8459 | 0.9414 | 0.8937 (0.0023) | 0.1888 | 0.6741 | 0.4298 |
+| A1 zero-shot | [100, 101, 102] | 0.7920 | 0.9162 | 0.8541 (0.0066) | 0.2281 | 0.7797 | 0.3684 |
+| A2 | [100, 101, 102] | 0.8394 | 0.9397 | 0.8896 (0.0038) | 0.1922 | 0.6894 | 0.4482 |
+| A2 zero-shot | [100, 101, 102] | 0.7927 | 0.9043 | 0.8485 (0.0047) | 0.2396 | 0.7844 | 0.3764 |
+| Aalto-124 | [100, 101, 102] | 0.8370 | 0.9392 | 0.8881 (0.0086) | 0.1947 | 0.6907 | 0.4262 |
+| Aalto-124 zero-shot | [100, 101, 102] | 0.7396 | 0.8959 | 0.8177 (0.0131) | 0.2655 | 0.7903 | 0.3621 |
+| Aalto-1000 | [100, 101, 102] | 0.8388 | 0.9399 | 0.8894 (0.0005) | 0.1933 | 0.6871 | 0.4296 |
+| Aalto-1000 zero-shot | [100, 101, 102] | 0.7837 | 0.9118 | 0.8478 (0.0217) | 0.2362 | 0.7870 | 0.3662 |
+| A0 | [100, 101, 102, 103, 104] | 0.7745 | 0.9154 | 0.8450 (0.0077) | 0.2358 | 0.8107 | 0.3226 |
+| A3 | [100, 101, 102] | 0.8428 | 0.9425 | 0.8927 (0.0041) | 0.1904 | 0.6748 | 0.4250 |
+
+- sd_seed: A1 0.0023, A1 zero-shot 0.0066, A2 0.0038, A2 zero-shot 0.0047, Aalto-124 0.0086, Aalto-124 zero-shot 0.0131, Aalto-1000 0.0005, Aalto-1000 zero-shot 0.0217, A0 0.0077, A3 0.0041.
+- A1 − A0 (decision 014, P24): **+0.0487** (threshold 0.0230), folds positive 10/10, seed pairings positive 3/3, **real** (k = 10: +0.0714, k = 200: +0.0260; guardrail worsening: eer -0.0469, fnr@tnr0.99 -0.1366).
+- Distance from the threshold: +0.0257 (more than ±0.002; no A/A rerun needed).
+- A2 − A0 (P25): **+0.0446** (threshold 0.0230), folds positive 10/10, seed pairings positive 3/3, **real** (k = 10: +0.0649, k = 200: +0.0243; guardrail worsening: eer -0.0435, fnr@tnr0.99 -0.1213).
+- Distance from the threshold: +0.0216 (more than ±0.002; no A/A rerun needed).
+- A3 − A1 (P24): **-0.0010** (threshold 0.0123), folds positive 6/10, seed pairings positive 1/3, **inconclusive** (k = 10: -0.0031, k = 200: +0.0011; guardrail worsening: eer +0.0016, fnr@tnr0.99 +0.0007).
+- Distance from the threshold: -0.0133 (more than ±0.002; no A/A rerun needed).
+- A3 − A2 (what Aalto adds to CA-159): **+0.0031** (threshold 0.0123), folds positive 5/10, seed pairings positive 2/3, **inconclusive** (k = 10: +0.0034, k = 200: +0.0028; guardrail worsening: eer -0.0018, fnr@tnr0.99 -0.0146).
+- Distance from the threshold: -0.0092 (more than ±0.002; no A/A rerun needed).
+- A1 − Aalto-1000 (dose: all − 1,000, P27): **+0.0043** (threshold 0.0110), folds positive 8/10, seed pairings positive 3/3, **inconclusive** (k = 10: +0.0071, k = 200: +0.0015; guardrail worsening: eer -0.0045, fnr@tnr0.99 -0.0130).
+- Distance from the threshold: -0.0067 (more than ±0.002; no A/A rerun needed).
+- Aalto-1000 − Aalto-124 (dose: 1,000 − 124): **+0.0013** (threshold 0.0259), folds positive 4/10, seed pairings positive 2/3, **inconclusive** (k = 10: +0.0018, k = 200: +0.0007; guardrail worsening: eer -0.0015, fnr@tnr0.99 -0.0036).
+- Distance from the threshold: -0.0247 (more than ±0.002; no A/A rerun needed).
+- A2 − Aalto-124 (P11: A2 − Aalto-124): **+0.0014** (threshold 0.0259), folds positive 7/10, seed pairings positive 1/3, **inconclusive** (k = 10: +0.0024, k = 200: +0.0005; guardrail worsening: eer -0.0025, fnr@tnr0.99 -0.0013).
+- Distance from the threshold: -0.0245 (more than ±0.002; no A/A rerun needed).
+
+| comparison | enroll_k | metric | mean difference | mean per-fold interval | intervals above 0 | intervals below 0 |
+| --- | --- | --- | --- | --- | --- | --- |
+| A1 − A0 | 10 | auc | +0.0758 | [+0.0176, +0.1375] | 18/30 | 0/30 |
+| A1 − A0 | 10 | eer | -0.0663 | [-0.1258, -0.0055] | 0/30 | 17/30 |
+| A1 − A0 | 10 | fnr@tnr0.99 | -0.1225 | [-0.2505, -0.0275] | 0/30 | 22/30 |
+| A1 − A0 | 200 | auc | +0.0300 | [+0.0048, +0.0581] | 22/30 | 0/30 |
+| A1 − A0 | 200 | eer | -0.0363 | [-0.0740, +0.0007] | 0/30 | 14/30 |
+| A1 − A0 | 200 | fnr@tnr0.99 | -0.1578 | [-0.3078, -0.0270] | 0/30 | 21/30 |
+| A2 − A0 | 10 | auc | +0.0692 | [+0.0165, +0.1259] | 18/30 | 0/30 |
+| A2 − A0 | 10 | eer | -0.0610 | [-0.1176, -0.0055] | 0/30 | 16/30 |
+| A2 − A0 | 10 | fnr@tnr0.99 | -0.1093 | [-0.2316, -0.0187] | 0/30 | 21/30 |
+| A2 − A0 | 200 | auc | +0.0283 | [+0.0050, +0.0539] | 21/30 | 1/30 |
+| A2 − A0 | 200 | eer | -0.0348 | [-0.0681, -0.0021] | 0/30 | 18/30 |
+| A2 − A0 | 200 | fnr@tnr0.99 | -0.1404 | [-0.2874, -0.0137] | 0/30 | 19/30 |
+| A3 − A1 | 10 | auc | -0.0031 | [-0.0304, +0.0248] | 2/30 | 2/30 |
+| A3 − A1 | 10 | eer | +0.0046 | [-0.0275, +0.0344] | 1/30 | 1/30 |
+| A3 − A1 | 10 | fnr@tnr0.99 | -0.0050 | [-0.0617, +0.0549] | 1/30 | 2/30 |
+| A3 − A1 | 200 | auc | +0.0011 | [-0.0091, +0.0113] | 6/30 | 3/30 |
+| A3 − A1 | 200 | eer | -0.0014 | [-0.0189, +0.0157] | 0/30 | 3/30 |
+| A3 − A1 | 200 | fnr@tnr0.99 | +0.0064 | [-0.0714, +0.0879] | 1/30 | 2/30 |
+| A3 − A2 | 10 | auc | +0.0034 | [-0.0398, +0.0481] | 2/30 | 0/30 |
+| A3 − A2 | 10 | eer | -0.0007 | [-0.0472, +0.0459] | 1/30 | 2/30 |
+| A3 − A2 | 10 | fnr@tnr0.99 | -0.0182 | [-0.1008, +0.0634] | 0/30 | 2/30 |
+| A3 − A2 | 200 | auc | +0.0028 | [-0.0151, +0.0205] | 4/30 | 2/30 |
+| A3 − A2 | 200 | eer | -0.0030 | [-0.0293, +0.0244] | 2/30 | 3/30 |
+| A3 − A2 | 200 | fnr@tnr0.99 | -0.0110 | [-0.1236, +0.1004] | 0/30 | 3/30 |
+| A1 − Aalto-1000 | 10 | auc | +0.0071 | [-0.0217, +0.0369] | 3/30 | 0/30 |
+| A1 − Aalto-1000 | 10 | eer | -0.0064 | [-0.0375, +0.0257] | 0/30 | 3/30 |
+| A1 − Aalto-1000 | 10 | fnr@tnr0.99 | -0.0102 | [-0.0758, +0.0442] | 1/30 | 0/30 |
+| A1 − Aalto-1000 | 200 | auc | +0.0015 | [-0.0092, +0.0127] | 3/30 | 3/30 |
+| A1 − Aalto-1000 | 200 | eer | -0.0026 | [-0.0202, +0.0149] | 0/30 | 4/30 |
+| A1 − Aalto-1000 | 200 | fnr@tnr0.99 | -0.0158 | [-0.0929, +0.0750] | 1/30 | 1/30 |
+| Aalto-1000 − Aalto-124 | 10 | auc | +0.0018 | [-0.0294, +0.0335] | 4/30 | 3/30 |
+| Aalto-1000 − Aalto-124 | 10 | eer | -0.0030 | [-0.0376, +0.0310] | 1/30 | 2/30 |
+| Aalto-1000 − Aalto-124 | 10 | fnr@tnr0.99 | -0.0106 | [-0.0776, +0.0587] | 0/30 | 1/30 |
+| Aalto-1000 − Aalto-124 | 200 | auc | +0.0007 | [-0.0126, +0.0137] | 4/30 | 3/30 |
+| Aalto-1000 − Aalto-124 | 200 | eer | +0.0001 | [-0.0195, +0.0210] | 4/30 | 3/30 |
+| Aalto-1000 − Aalto-124 | 200 | fnr@tnr0.99 | +0.0034 | [-0.0923, +0.0936] | 3/30 | 1/30 |
+| A2 − Aalto-124 | 10 | auc | +0.0024 | [-0.0418, +0.0456] | 5/30 | 4/30 |
+| A2 − Aalto-124 | 10 | eer | -0.0041 | [-0.0505, +0.0408] | 3/30 | 3/30 |
+| A2 − Aalto-124 | 10 | fnr@tnr0.99 | -0.0075 | [-0.0924, +0.0765] | 0/30 | 4/30 |
+| A2 − Aalto-124 | 200 | auc | +0.0005 | [-0.0200, +0.0213] | 3/30 | 4/30 |
+| A2 − Aalto-124 | 200 | eer | -0.0009 | [-0.0323, +0.0296] | 2/30 | 5/30 |
+| A2 − Aalto-124 | 200 | fnr@tnr0.99 | +0.0049 | [-0.1112, +0.1337] | 3/30 | 1/30 |
+| A1 − baseline | 10 | auc | +0.0535 | [-0.0095, +0.1151] | 14/30 | 0/30 |
+| A1 − baseline | 10 | eer | -0.0406 | [-0.1030, +0.0259] | 0/30 | 8/30 |
+| A1 − baseline | 10 | fnr@tnr0.99 | -0.1835 | [-0.3136, -0.0435] | 0/30 | 25/30 |
+| A1 − baseline | 200 | auc | +0.0264 | [+0.0020, +0.0564] | 18/30 | 0/30 |
+| A1 − baseline | 200 | eer | -0.0212 | [-0.0618, +0.0148] | 0/30 | 5/30 |
+| A1 − baseline | 200 | fnr@tnr0.99 | -0.1440 | [-0.2974, +0.0415] | 0/30 | 11/30 |
+| A2 − baseline | 10 | auc | +0.0470 | [-0.0117, +0.1039] | 13/30 | 0/30 |
+| A2 − baseline | 10 | eer | -0.0354 | [-0.0939, +0.0262] | 0/30 | 7/30 |
+| A2 − baseline | 10 | fnr@tnr0.99 | -0.1703 | [-0.3029, -0.0324] | 0/30 | 27/30 |
+| A2 − baseline | 200 | auc | +0.0247 | [+0.0005, +0.0547] | 19/30 | 0/30 |
+| A2 − baseline | 200 | eer | -0.0197 | [-0.0613, +0.0156] | 0/30 | 7/30 |
+| A2 − baseline | 200 | fnr@tnr0.99 | -0.1267 | [-0.2810, +0.0624] | 0/30 | 8/30 |
+
+- Wall-clock of this record's runs (pre-training, fine-tuning, scoring): 113 min.
+
