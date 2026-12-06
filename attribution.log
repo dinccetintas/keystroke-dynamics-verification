@@ -1,0 +1,163 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+pre-trained a1 seed 0: {'seconds': 133.31542760000002, 'final_loss': 2.019159560203552, 'aalto_random': 0.7733457981430351, 'aalto_trained': 0.9430880217638459, 'ca159_random': 0.7767791275724246, 'ca159_trained': 0.9156043603662338}
+pre-trained a1 seed 1: {'seconds': 132.81421077700003, 'final_loss': 1.999880255460739, 'aalto_random': 0.7727386937631965, 'aalto_trained': 0.9353153389096421, 'ca159_random': 0.7490420729633198, 'ca159_trained': 0.9056385619224446}
+pre-trained a1 seed 2: {'seconds': 132.25642843600002, 'final_loss': 2.0109496839046477, 'aalto_random': 0.7823262445184344, 'aalto_trained': 0.940442804260733, 'ca159_random': 0.7746511636147175, 'ca159_trained': 0.9155436373235444}
+pre-trained a1 seed 100: {'seconds': 140.76808585900005, 'final_loss': 2.0344316744804383, 'aalto_random': 0.7893116141519139, 'aalto_trained': 0.9404928617833361, 'ca159_random': 0.7822720604909575, 'ca159_trained': 0.9160220693491694}
+pre-trained a1 seed 101: {'seconds': 135.119936844, 'final_loss': 2.0533245947360994, 'aalto_random': 0.7660952953278112, 'aalto_trained': 0.9408317605976937, 'ca159_random': 0.7596275476217472, 'ca159_trained': 0.91260111648903}
+pre-trained a1 seed 102: {'seconds': 130.36834720699994, 'final_loss': 2.0385013146400452, 'aalto_random': 0.7762810134805913, 'aalto_trained': 0.9383347720751449, 'ca159_random': 0.7840210701428653, 'ca159_trained': 0.9141420467430127}
+pre-trained a2 seed 0: {'seconds': 135.29992515000004, 'final_loss': 2.326309805870056, 'aalto_random': 0.7646397927832819, 'aalto_trained': 0.9097013094851388, 'ca159_random': 0.7717446514116446, 'ca159_trained': 0.9212552794943024}
+pre-trained a2 seed 1: {'seconds': 137.15903765299993, 'final_loss': 2.2986781480312346, 'aalto_random': 0.7583784919603703, 'aalto_trained': 0.8912789771804448, 'ca159_random': 0.740916213716764, 'ca159_trained': 0.9200338649441577}
+pre-trained a2 seed 2: {'seconds': 136.36398005599995, 'final_loss': 2.301444382429123, 'aalto_random': 0.7747460322938661, 'aalto_trained': 0.9027591169942073, 'ca159_random': 0.7707766260133795, 'ca159_trained': 0.9192565125574014}
+pre-trained a2 seed 100: {'seconds': 139.3562680739999, 'final_loss': 2.3234552149772645, 'aalto_random': 0.7793913763467056, 'aalto_trained': 0.9102225231443885, 'ca159_random': 0.7773554428397302, 'ca159_trained': 0.9230119957905778}
+pre-trained a2 seed 101: {'seconds': 135.23663667200003, 'final_loss': 2.312194486141205, 'aalto_random': 0.7567631036489633, 'aalto_trained': 0.8965178787017486, 'ca159_random': 0.7484618157917116, 'ca159_trained': 0.9187344095470266}
+pre-trained a2 seed 102: {'seconds': 141.75458814700005, 'final_loss': 2.296771483898163, 'aalto_random': 0.7676222869633479, 'aalto_trained': 0.9032523347409454, 'ca159_random': 0.7786616304779181, 'ca159_trained': 0.9248501633454278}
+pre-trained a1u124 seed 100: {'seconds': 131.94741173800003, 'final_loss': 1.5687622146606446, 'aalto_random': 0.7893116141519139, 'aalto_trained': 0.9163238326295273, 'ca159_random': 0.7822720604909575, 'ca159_trained': 0.8865398584103408}
+pre-trained a1u124 seed 101: {'seconds': 119.62711441800002, 'final_loss': 1.5678001708984375, 'aalto_random': 0.7660952953278112, 'aalto_trained': 0.9100616696443075, 'ca159_random': 0.7596275476217472, 'ca159_trained': 0.8737357559952378}
+pre-trained a1u124 seed 102: {'seconds': 119.98622948599996, 'final_loss': 1.5972854696512222, 'aalto_random': 0.7762810134805913, 'aalto_trained': 0.9209255285312112, 'ca159_random': 0.7840210701428653, 'ca159_trained': 0.8718340750609446}
+pre-trained a1u1000 seed 100: {'seconds': 126.14133785700005, 'final_loss': 2.0250325810909273, 'aalto_random': 0.7893116141519139, 'aalto_trained': 0.9431719770180281, 'ca159_random': 0.7822720604909575, 'ca159_trained': 0.8988963996683487}
+pre-trained a1u1000 seed 101: {'seconds': 130.04740023099976, 'final_loss': 2.04556360578537, 'aalto_random': 0.7660952953278112, 'aalto_trained': 0.9393746596015374, 'ca159_random': 0.7596275476217472, 'ca159_trained': 0.8959049372129938}
+pre-trained a1u1000 seed 102: {'seconds': 137.49509092499966, 'final_loss': 1.9900483970642089, 'aalto_random': 0.7762810134805913, 'aalto_trained': 0.9428669319473769, 'ca159_random': 0.7840210701428653, 'ca159_trained': 0.9166103874936219}
+done grid_a1_s500_lr0.001_seed0.csv
+done grid_a1_s500_lr0.001_seed1.csv
+done grid_a1_s500_lr0.001_seed2.csv
+done grid_a1_s500_lr0.0003_seed0.csv
+done grid_a1_s500_lr0.0003_seed1.csv
+done grid_a1_s500_lr0.0003_seed2.csv
+done grid_a1_s2000_lr0.001_seed0.csv
+done grid_a1_s2000_lr0.001_seed1.csv
+done grid_a1_s2000_lr0.001_seed2.csv
+done grid_a1_s2000_lr0.0003_seed0.csv
+done grid_a1_s2000_lr0.0003_seed1.csv
+done grid_a1_s2000_lr0.0003_seed2.csv
+done grid_a2_s500_lr0.001_seed0.csv
+done grid_a2_s500_lr0.001_seed1.csv
+done grid_a2_s500_lr0.001_seed2.csv
+done grid_a2_s500_lr0.0003_seed0.csv
+done grid_a2_s500_lr0.0003_seed1.csv
+done grid_a2_s500_lr0.0003_seed2.csv
+done grid_a2_s2000_lr0.001_seed0.csv
+done grid_a2_s2000_lr0.001_seed1.csv
+done grid_a2_s2000_lr0.001_seed2.csv
+done grid_a2_s2000_lr0.0003_seed0.csv
+done grid_a2_s2000_lr0.0003_seed1.csv
+done grid_a2_s2000_lr0.0003_seed2.csv
+done a1_seed100_r0h0.csv
+done a1zs_seed100_r0h0.csv
+done a1_seed101_r0h0.csv
+done a1zs_seed101_r0h0.csv
+done a1_seed102_r0h0.csv
+done a1zs_seed102_r0h0.csv
+done a2_seed100_r0h0.csv
+done a2zs_seed100_r0h0.csv
+done a2_seed101_r0h0.csv
+done a2zs_seed101_r0h0.csv
+done a2_seed102_r0h0.csv
+done a2zs_seed102_r0h0.csv
+done a1u124_seed100_r0h0.csv
+done a1u124zs_seed100_r0h0.csv
+done a1u124_seed101_r0h0.csv
+done a1u124zs_seed101_r0h0.csv
+done a1u124_seed102_r0h0.csv
+done a1u124zs_seed102_r0h0.csv
+done a1u1000_seed100_r0h0.csv
+done a1u1000zs_seed100_r0h0.csv
+done a1u1000_seed101_r0h0.csv
+done a1u1000zs_seed101_r0h0.csv
+done a1u1000_seed102_r0h0.csv
+done a1u1000zs_seed102_r0h0.csv
+done a1_seed100_r0h1.csv
+done a1zs_seed100_r0h1.csv
+done a1_seed101_r0h1.csv
+done a1zs_seed101_r0h1.csv
+done a1_seed102_r0h1.csv
+done a1zs_seed102_r0h1.csv
+done a2_seed100_r0h1.csv
+done a2zs_seed100_r0h1.csv
+done a2_seed101_r0h1.csv
+done a2zs_seed101_r0h1.csv
+done a2_seed102_r0h1.csv
+done a2zs_seed102_r0h1.csv
+done a1u124_seed100_r0h1.csv
+done a1u124zs_seed100_r0h1.csv
+done a1u124_seed101_r0h1.csv
+done a1u124zs_seed101_r0h1.csv
+done a1u124_seed102_r0h1.csv
+done a1u124zs_seed102_r0h1.csv
+done a1u1000_seed100_r0h1.csv
+done a1u1000zs_seed100_r0h1.csv
+done a1u1000_seed101_r0h1.csv
+done a1u1000zs_seed101_r0h1.csv
+done a1u1000_seed102_r0h1.csv
+done a1u1000zs_seed102_r0h1.csv
+done a1_seed100_r1h0.csv
+done a1zs_seed100_r1h0.csv
+done a1_seed101_r1h0.csv
+done a1zs_seed101_r1h0.csv
+done a1_seed102_r1h0.csv
+done a1zs_seed102_r1h0.csv
+done a2_seed100_r1h0.csv
+done a2zs_seed100_r1h0.csv
+done a2_seed101_r1h0.csv
+done a2zs_seed101_r1h0.csv
+done a2_seed102_r1h0.csv
+done a2zs_seed102_r1h0.csv
+done a1u124_seed100_r1h0.csv
+done a1u124zs_seed100_r1h0.csv
+done a1u124_seed101_r1h0.csv
+done a1u124zs_seed101_r1h0.csv
+done a1u124_seed102_r1h0.csv
+done a1u124zs_seed102_r1h0.csv
+done a1u1000_seed100_r1h0.csv
+done a1u1000zs_seed100_r1h0.csv
+done a1u1000_seed101_r1h0.csv
+done a1u1000zs_seed101_r1h0.csv
+done a1u1000_seed102_r1h0.csv
+done a1u1000zs_seed102_r1h0.csv
+done a1_seed100_r1h1.csv
+done a1zs_seed100_r1h1.csv
+done a1_seed101_r1h1.csv
+done a1zs_seed101_r1h1.csv
+done a1_seed102_r1h1.csv
+done a1zs_seed102_r1h1.csv
+done a2_seed100_r1h1.csv
+done a2zs_seed100_r1h1.csv
+done a2_seed101_r1h1.csv
+done a2zs_seed101_r1h1.csv
+done a2_seed102_r1h1.csv
+done a2zs_seed102_r1h1.csv
+done a1u124_seed100_r1h1.csv
+done a1u124zs_seed100_r1h1.csv
+done a1u124_seed101_r1h1.csv
+done a1u124zs_seed101_r1h1.csv
+done a1u124_seed102_r1h1.csv
+done a1u124zs_seed102_r1h1.csv
+done a1u1000_seed100_r1h1.csv
+done a1u1000zs_seed100_r1h1.csv
+done a1u1000_seed101_r1h1.csv
+done a1u1000zs_seed101_r1h1.csv
+done a1u1000_seed102_r1h1.csv
+done a1u1000zs_seed102_r1h1.csv
+done a1_seed100_r2h0.csv
+done a1zs_seed100_r2h0.csv
+done a1_seed101_r2h0.csv
+done a1zs_seed101_r2h0.csv
+done a1_seed102_r2h0.csv
+done a1zs_seed102_r2h0.csv
+done a2_seed100_r2h0.csv
+done a2zs_seed100_r2h0.csv
+done a2_seed101_r2h0.csv
+done a2zs_seed101_r2h0.csv
+done a2_seed102_r2h0.csv
+done a2zs_seed102_r2h0.csv
+done a1u124_seed100_r2h0.csv
+done a1u124zs_seed100_r2h0.csv
+done a1u124_seed101_r2h0.csv
+done a1u124zs_seed101_r2h0.csv
+done a1u124_seed102_r2h0.csv
+done a1u124zs_seed102_r2h0.csv
+done a1u1000_seed100_r2h0.csv
+done a1u1000zs_seed100_r2h0.csv
+done a1u1000_seed101_r2h0.csv
+done a1u1000zs_seed101_r2h0.csv
+done a1u1000_seed102_r2h0.csv
+done a1u1000zs_seed102_r2h0.csv

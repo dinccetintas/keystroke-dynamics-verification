@@ -1,0 +1,96 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+pre-trained shuf seed 100: {'seconds': 109.04648822599984, 'final_loss': 3.4738994841575623, 'aalto_random': 0.7888782693140599, 'aalto_trained': 0.6296126251962535, 'ca159_random': 0.7820685873632293, 'ca159_trained': 0.6496257848375758}
+pre-trained shuf seed 101: {'seconds': 95.44249652100007, 'final_loss': 3.4744014468193054, 'aalto_random': 0.765678911537004, 'aalto_trained': 0.5361178299767202, 'ca159_random': 0.7591557149640001, 'ca159_trained': 0.5269645299478428}
+pre-trained shuf seed 102: {'seconds': 109.95484301099987, 'final_loss': 3.473367840766907, 'aalto_random': 0.7758777644686266, 'aalto_trained': 0.5546179998375833, 'ca159_random': 0.7838032024207722, 'ca159_trained': 0.5687783905691932}
+done shuf_seed100_r0h0.csv
+done shufzs_seed100_r0h0.csv
+done shuf_seed101_r0h0.csv
+done shufzs_seed101_r0h0.csv
+done shuf_seed102_r0h0.csv
+done shufzs_seed102_r0h0.csv
+done shuf_seed100_r0h1.csv
+done shufzs_seed100_r0h1.csv
+done shuf_seed101_r0h1.csv
+done shufzs_seed101_r0h1.csv
+done shuf_seed102_r0h1.csv
+done shufzs_seed102_r0h1.csv
+done shuf_seed100_r1h0.csv
+done shufzs_seed100_r1h0.csv
+done shuf_seed101_r1h0.csv
+done shufzs_seed101_r1h0.csv
+done shuf_seed102_r1h0.csv
+done shufzs_seed102_r1h0.csv
+done shuf_seed100_r1h1.csv
+WARNING k=10: AUC 0.497 < 0.5 - is the score sign inverted? Higher must mean more likely genuine.
+done shufzs_seed100_r1h1.csv
+done shuf_seed101_r1h1.csv
+done shufzs_seed101_r1h1.csv
+done shuf_seed102_r1h1.csv
+done shufzs_seed102_r1h1.csv
+done shuf_seed100_r2h0.csv
+done shufzs_seed100_r2h0.csv
+done shuf_seed101_r2h0.csv
+done shufzs_seed101_r2h0.csv
+done shuf_seed102_r2h0.csv
+done shufzs_seed102_r2h0.csv
+done shuf_seed100_r2h1.csv
+WARNING k=10: AUC 0.496 < 0.5 - is the score sign inverted? Higher must mean more likely genuine.
+WARNING k=10: AUC 0.485 < 0.5 - is the score sign inverted? Higher must mean more likely genuine.
+done shufzs_seed100_r2h1.csv
+done shuf_seed101_r2h1.csv
+done shufzs_seed101_r2h1.csv
+done shuf_seed102_r2h1.csv
+done shufzs_seed102_r2h1.csv
+done shuf_seed100_r3h0.csv
+done shufzs_seed100_r3h0.csv
+done shuf_seed101_r3h0.csv
+done shufzs_seed101_r3h0.csv
+done shuf_seed102_r3h0.csv
+done shufzs_seed102_r3h0.csv
+done shuf_seed100_r3h1.csv
+done shufzs_seed100_r3h1.csv
+done shuf_seed101_r3h1.csv
+done shufzs_seed101_r3h1.csv
+done shuf_seed102_r3h1.csv
+done shufzs_seed102_r3h1.csv
+done shuf_seed100_r4h0.csv
+done shufzs_seed100_r4h0.csv
+done shuf_seed101_r4h0.csv
+done shufzs_seed101_r4h0.csv
+done shuf_seed102_r4h0.csv
+done shufzs_seed102_r4h0.csv
+done shuf_seed100_r4h1.csv
+WARNING k=10: AUC 0.493 < 0.5 - is the score sign inverted? Higher must mean more likely genuine.
+done shufzs_seed100_r4h1.csv
+done shuf_seed101_r4h1.csv
+done shufzs_seed101_r4h1.csv
+done shuf_seed102_r4h1.csv
+done shufzs_seed102_r4h1.csv
+Traceback (most recent call last):
+  File "/home/user/keystroke-verifier/scripts/d7_shuffled.py", line 207, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/keystroke-verifier/scripts/d7_shuffled.py", line 174, in main
+    seed_means = pooled.groupby("seed")["auc"].mean()
+                 ~~~~~~~~~~~~~~^^^^^^^^
+  File "/home/user/keystroke-verifier/.venv/lib/python3.13/site-packages/pandas/util/_decorators.py", line 335, in wrapper
+    return func(*args, **kwargs)
+  File "/home/user/keystroke-verifier/.venv/lib/python3.13/site-packages/pandas/core/frame.py", line 13788, in groupby
+    return DataFrameGroupBy(
+        obj=self,
+    ...<6 lines>...
+        dropna=dropna,
+    )
+  File "/home/user/keystroke-verifier/.venv/lib/python3.13/site-packages/pandas/core/groupby/groupby.py", line 849, in __init__
+    grouper, exclusions, obj = get_grouper(
+                               ~~~~~~~~~~~^
+        obj,
+        ^^^^
+    ...<4 lines>...
+        dropna=self.dropna,
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/user/keystroke-verifier/.venv/lib/python3.13/site-packages/pandas/core/groupby/grouper.py", line 925, in get_grouper
+    raise KeyError(gpr)
+KeyError: 'seed'

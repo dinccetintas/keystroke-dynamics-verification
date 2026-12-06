@@ -1,0 +1,47 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+## d7-shuffled — decision 007's shuffled-label control, as decision 013 fixes it (2026-12-06, commit `f34a7ea-dirty`)
+
+- Command: `uv run python scripts/d7_shuffled.py`. A3's recipe with person labels permuted across Aalto sentences and CA-159 sessions; seeds 100-102 paired with A3's; fine-tuning 2000 steps, lr 0.001. Development folds only.
+
+| seed | Aalto gate random → trained | CA-159 gate random → trained | margin ≥ 0.05 | loss (last 500) |
+| --- | --- | --- | --- | --- |
+| 100 | 0.7889 → 0.6296 | 0.7821 → 0.6496 | no | 3.474 |
+| 101 | 0.7657 → 0.5361 | 0.7592 → 0.5270 | no | 3.474 |
+| 102 | 0.7759 → 0.5546 | 0.7838 → 0.5688 | no | 3.473 |
+
+| arm | seeds | AUC k=10 | AUC k=200 | AUC mean over k (seed sd) | EER | FNR@TNR99 | MAP@R |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| shuffled | [100, 101, 102] | 0.8157 | 0.9304 | 0.8730 (0.0023) | 0.2093 | 0.7527 | 0.3825 |
+| shuffled zero-shot | [100, 101, 102] | 0.5929 | 0.7582 | 0.6756 (0.0358) | 0.3752 | 0.9324 | 0.2034 |
+| A0 | [100, 101, 102, 103, 104] | 0.7745 | 0.9154 | 0.8450 (0.0077) | 0.2358 | 0.8107 | 0.3226 |
+| A3 | [100, 101, 102] | 0.8428 | 0.9425 | 0.8927 (0.0041) | 0.1904 | 0.6748 | 0.4250 |
+
+- sd_seed: shuffled 0.0023, shuffled zero-shot 0.0358, A0 0.0077, A3 0.0041.
+- shuffled − A0: **+0.0281** (threshold 0.0230), folds positive 10/10, seed pairings positive 3/3, **real** (k = 10: +0.0412, k = 200: +0.0150; guardrail worsening: eer -0.0265, fnr@tnr0.99 -0.0581).
+- Distance from the threshold: +0.0050 (more than ±0.002; no A/A rerun needed).
+- A3 − shuffled: **+0.0196** (threshold 0.0123), folds positive 10/10, seed pairings positive 3/3, **real** (k = 10: +0.0271, k = 200: +0.0121; guardrail worsening: eer -0.0189, fnr@tnr0.99 -0.0779).
+- Distance from the threshold: +0.0073 (more than ±0.002; no A/A rerun needed).
+- shuffled zero-shot − A0: **-0.1694** (threshold 0.1073), folds positive 0/10, seed pairings positive 0/3, **inconclusive** (k = 10: -0.1816, k = 200: -0.1572; guardrail worsening: eer +0.1395, fnr@tnr0.99 +0.1217).
+- Distance from the threshold: -0.2767 (more than ±0.002; no A/A rerun needed).
+
+| comparison | enroll_k | metric | mean difference | mean per-fold interval | intervals above 0 | intervals below 0 |
+| --- | --- | --- | --- | --- | --- | --- |
+| shuffled − A0 | 10 | auc | +0.0455 | [-0.0057, +0.0992] | 13/30 | 0/30 |
+| shuffled − A0 | 10 | eer | -0.0378 | [-0.0906, +0.0146] | 0/30 | 10/30 |
+| shuffled − A0 | 10 | fnr@tnr0.99 | -0.0622 | [-0.1606, +0.0127] | 0/30 | 10/30 |
+| shuffled − A0 | 200 | auc | +0.0189 | [-0.0032, +0.0434] | 11/30 | 0/30 |
+| shuffled − A0 | 200 | eer | -0.0239 | [-0.0558, +0.0076] | 0/30 | 10/30 |
+| shuffled − A0 | 200 | fnr@tnr0.99 | -0.0610 | [-0.1990, +0.0487] | 0/30 | 6/30 |
+| A3 − shuffled | 10 | auc | +0.0271 | [-0.0166, +0.0741] | 8/30 | 0/30 |
+| A3 − shuffled | 10 | eer | -0.0239 | [-0.0717, +0.0217] | 0/30 | 5/30 |
+| A3 − shuffled | 10 | fnr@tnr0.99 | -0.0653 | [-0.1551, +0.0141] | 0/30 | 12/30 |
+| A3 − shuffled | 200 | auc | +0.0121 | [-0.0045, +0.0292] | 11/30 | 0/30 |
+| A3 − shuffled | 200 | eer | -0.0139 | [-0.0395, +0.0119] | 0/30 | 6/30 |
+| A3 − shuffled | 200 | fnr@tnr0.99 | -0.0904 | [-0.2017, +0.0232] | 0/30 | 13/30 |
+| shuffled zero-shot − A0 | 10 | auc | -0.1773 | [-0.2534, -0.0935] | 0/30 | 28/30 |
+| shuffled zero-shot − A0 | 10 | eer | +0.1252 | [+0.0489, +0.2021] | 24/30 | 0/30 |
+| shuffled zero-shot − A0 | 10 | fnr@tnr0.99 | +0.0729 | [+0.0014, +0.1698] | 16/30 | 0/30 |
+| shuffled zero-shot − A0 | 200 | auc | -0.1532 | [-0.2080, -0.0952] | 0/30 | 30/30 |
+| shuffled zero-shot − A0 | 200 | eer | +0.1449 | [+0.0877, +0.2009] | 30/30 | 0/30 |
+| shuffled zero-shot − A0 | 200 | fnr@tnr0.99 | +0.1634 | [+0.0556, +0.2931] | 26/30 | 0/30 |
+
