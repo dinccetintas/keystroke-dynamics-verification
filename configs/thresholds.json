@@ -1,0 +1,15 @@
+{
+  "verifier": "V1b",
+  "rule": "median over the 10 development-CV folds of each fold's pooled threshold",
+  "n_folds": 10,
+  "thresholds": {
+    "10": {
+      "tpr0.95": -1.2406886610963404,
+      "tnr0.99": -0.687261099384566
+    },
+    "200": {
+      "tpr0.95": -0.7937032468365967,
+      "tnr0.99": -0.5120778093450895
+    }
+  }
+}

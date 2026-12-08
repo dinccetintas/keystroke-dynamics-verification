@@ -1,0 +1,46 @@
+{
+  "_status": "DRAFT, not committed: for the dress rehearsal only. Freezing needs the user's go (decision 019).",
+  "decision": "019",
+  "final_verifier": "V1b",
+  "thresholds_verifier": "V1b",
+  "final_system": "E1 (WCCN on 10 holds + 9 UD timings, mean fill; decisions 015, 017) refitted on the 34 development subjects; V1b: score = minus the Euclidean distance from the unit-length attempt embedding to its nearest unit-length enrolment embedding; no score normalisation (decision 018).",
+  "training_subjects": "the 34 development subjects (decision 001 split)",
+  "thresholds": {
+    "10": {
+      "tpr0.95": -1.2406886610963404,
+      "tnr0.99": -0.687261099384566
+    },
+    "200": {
+      "tpr0.95": -0.7937032468365967,
+      "tnr0.99": -0.5120778093450895
+    }
+  },
+  "threshold_policy": "median over the 10 development-CV folds of each fold's pooled threshold; per enrolment size; targets TPR 0.95 and TNR 0.99; source configs/thresholds.json",
+  "bootstrap": {
+    "n_boot": 2000,
+    "seed": 2029,
+    "unit": "subject blocks, paired between systems (decision 001)"
+  },
+  "robustness": {
+    "grid": "decision 017 (scripts/d8_robustness.py LEVELS and DRAWS)",
+    "systems": [
+      "baseline",
+      "final"
+    ],
+    "templates": "fitted on clean enrolment"
+  },
+  "models": [
+    "baseline",
+    "final",
+    "A0",
+    "A3"
+  ],
+  "models_note": "Option (ii), the user's decision (2026-12-07): A0 (seeds 100-104) and A3 (seeds 100-102) under V0, D7's recipe, reported rows only (decision 019, item 5).",
+  "outputs": "outputs/eval/: scores, metrics, intervals, per-subject, final_minus_baseline, thresholds_realised, robustness",
+  "checkpoints": {
+    "a3_seed100.pt": "e05067901e42f0fa64a32e09e86f3daaf4be8fb80232539827684ce9b6131138",
+    "a3_seed101.pt": "224734991f154262d3130875029c39728c008fe5137fedc24fa755355aa463e0",
+    "a3_seed102.pt": "3c0bb4d417b1c544a6e52a9208bca145620d9eae4cf33537b4a3eb893380f146"
+  },
+  "checkpoints_note": "sha256 of A3's pre-trained checkpoints (outputs/d7, from backup/d7-outputs); the run refuses any other file."
+}

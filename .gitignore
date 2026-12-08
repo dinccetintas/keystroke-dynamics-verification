@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Data is never committed (brief: "Don't commit the raw data itself").
+# Only checksums and the seeded list of selected external user IDs are tracked.
+data/*
+!data/checksums.sha256
+!data/*_user_ids.txt
+!data/.gitkeep
+
+# Model weights and intermediate artefacts; score files under outputs/scores are tracked.
+outputs/*
+!outputs/scores/
+*.pt
+docs/report/build/report.html

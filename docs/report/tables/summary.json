@@ -1,0 +1,8 @@
+{
+  "mode": "eval",
+  "final_verifier": "V1b",
+  "commit": "5389c91bfa6657868c095c01b3ae72afd374453c",
+  "checks": [
+    "layout: 28560 rows per file, 840 per subject and k"
+  ]
+}
